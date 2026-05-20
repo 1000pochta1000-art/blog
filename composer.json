@@ -1,0 +1,21 @@
+{
+    "name": "users/vardamp",
+    "autoload": {
+        "files": [
+            "functions/app.php",
+            "functions/categories.php",
+            "functions/posts.php"
+        ],
+        "psr-4": {
+            "Users\\Vardamp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Olga"
+        }
+    ],
+    "require-dev": {
+        "symfony/var-dumper": "*"
+    }
+}
